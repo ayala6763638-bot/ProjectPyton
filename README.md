@@ -30,8 +30,8 @@
 
 ```bash
 cd smart_weather_wardrobe
-python -m pip install -r requirements.txt
-python run.py
+python3 -m pip install -r requirements.txt
+python3 run.py
 ```
 
 יש להזין עיר באנגלית, למשל `Tel Aviv`, `Jerusalem`, `London` או `New York`.

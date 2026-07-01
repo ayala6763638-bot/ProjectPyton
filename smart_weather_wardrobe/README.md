@@ -37,8 +37,8 @@ smart_weather_wardrobe/
 ## התקנה והרצה
 
 ```bash
-python -m pip install -r requirements.txt
-python run.py
+python3 -m pip install -r requirements.txt
+python3 run.py
 ```
 
 ## דוגמאות לשימוש
